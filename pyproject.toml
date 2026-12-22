@@ -1,0 +1,12 @@
+[project]
+name = "info-h500-labs"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "nibabel>=5.5.0",
+    "numpy>=2.5.5",
+    "pydicom>=3.0.2",
+    "scikit-image>=0.26.0",
+]
